@@ -17,7 +17,7 @@ Close bitcanna-qt
 
 ### Edit bitcanna conf
 
-Open your bitcoin.con file (same place as wallet.dat)
+Open your bitcoin.conf file (same place as wallet.dat)
 Add this:
 
     server=1
