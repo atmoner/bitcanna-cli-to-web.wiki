@@ -1,6 +1,4 @@
-Welcome to the bitcanna-cli-to-web wiki!
-
-* Installation
+# Installation
 
  1. [Turn off bitcanna](#turn-off-bitcanna "Turn off bitcanna")
  2. [Edit bitcanna conf](#edit-bitcanna-conf "Edit bitcanna conf")
