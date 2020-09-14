@@ -1,0 +1,1 @@
+![](https://explorer.bitcanna.io/images/bcna-logo.svg)
